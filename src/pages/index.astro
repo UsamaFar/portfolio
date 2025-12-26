@@ -1,0 +1,314 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SITE } from "../config";
+
+const projects = [
+    {
+        title: "Remora",
+        category: "System Architecture",
+        year: "2025",
+        description: "Resource management platform with real-time analytics.",
+        link: "#",
+    },
+    {
+        title: "Vercel Clone",
+        category: "Frontend Engineering",
+        year: "2024",
+        description: "Pixel-perfect recreation of Vercel's dashboard.",
+        link: "#",
+    },
+    {
+        title: "Lumina",
+        category: "Design System",
+        year: "2023",
+        description: "Comprehensive React component library.",
+        link: "#",
+    },
+];
+---
+
+<Layout title={`${SITE.title} — Software Designer`}>
+    <!-- Hero Section -->
+    <section
+        id="home"
+        class="min-h-screen px-6 md:px-12 flex flex-col justify-end pb-12 md:pb-20 pt-32 md:pt-40 max-w-[1800px] mx-auto"
+    >
+        <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-0 h-full w-full"
+        >
+            <!-- Text Content -->
+            <div class="flex flex-col justify-end order-2 md:order-1 z-10">
+                <div class="animate-slide-up space-y-6 md:space-y-8">
+                    <p
+                        class="text-base md:text-xl text-zinc-400 max-w-lg leading-relaxed mix-blend-difference"
+                    >
+                        Refining digital interactions through precision
+                        engineering and typographic discipline.
+                    </p>
+                    <h1
+                        class="text-[14vw] md:text-[10vw] leading-[0.85] md:leading-[0.8] font-serif tracking-tighter mix-blend-difference"
+                    >
+                        Software <br />
+                        <span class="md:ml-[8vw] italic text-zinc-500"
+                            >Designer</span
+                        >
+                    </h1>
+                </div>
+            </div>
+
+            <!-- Image Content -->
+            <div
+                class="flex items-start md:items-center justify-end h-full order-1 md:order-2"
+            >
+                <div
+                    class="w-full md:w-[80%] aspect-[3/4] md:aspect-[4/5] overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 ease-out relative group rounded-2xl md:rounded-3xl"
+                >
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 to-transparent z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                    >
+                    </div>
+                    <img
+                        src="/osama.jpeg"
+                        alt="Osama Farooqui"
+                        class="w-full h-full object-cover object-top"
+                    />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Events Section -->
+    <section
+        id="experience"
+        class="py-20 md:py-32 px-6 md:px-12 max-w-[1800px] mx-auto border-t border-white/10"
+    >
+        <div class="flex items-end justify-between mb-12 md:mb-20">
+            <h2 class="text-xs md:text-sm uppercase tracking-widest">
+                Experience & Events
+            </h2>
+            <span
+                class="text-xs md:text-sm uppercase tracking-widest text-zinc-500"
+                >(2025)</span
+            >
+        </div>
+
+        <div class="space-y-8">
+            <div
+                class="group border-b border-white/10 py-8 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-white/5 transition-colors px-0 md:px-6 md:-mx-6 cursor-default"
+            >
+                <div class="w-full md:w-1/3 mb-4 md:mb-0">
+                    <span
+                        class="text-[10px] md:text-xs font-mono text-zinc-500 block mb-2"
+                    >
+                        Internship / 2025 (2 Months)
+                    </span>
+                    <h3
+                        class="text-2xl md:text-4xl font-serif italic text-white group-hover:text-zinc-200 transition-colors"
+                    >
+                        Web Development
+                    </h3>
+                </div>
+                <div class="flex flex-col md:items-end gap-1">
+                    <p class="text-white text-lg md:text-xl">
+                        Pixi Technologies
+                    </p>
+                    <span class="text-zinc-500 text-sm font-mono"
+                        >Frontend Developer Intern</span
+                    >
+                </div>
+            </div>
+
+            <div
+                class="group border-b border-white/10 py-8 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-white/5 transition-colors px-0 md:px-6 md:-mx-6 cursor-default"
+            >
+                <div class="w-full md:w-1/3 mb-4 md:mb-0">
+                    <span
+                        class="text-[10px] md:text-xs font-mono text-zinc-500 block mb-2"
+                    >
+                        Event / 2025
+                    </span>
+                    <h3
+                        class="text-2xl md:text-4xl font-serif italic text-white group-hover:text-zinc-200 transition-colors"
+                    >
+                        ICCA Event
+                    </h3>
+                </div>
+                <div class="flex flex-col md:items-end gap-1">
+                    <p class="text-white text-lg md:text-xl">
+                        Salim Habib University
+                    </p>
+                    <span class="text-zinc-500 text-sm font-mono"
+                        >Attendee & Participant</span
+                    >
+                </div>
+            </div>
+
+            <div
+                class="group border-b border-white/10 py-8 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-white/5 transition-colors px-0 md:px-6 md:-mx-6 cursor-default"
+            >
+                <div class="w-full md:w-1/3 mb-4 md:mb-0">
+                    <span
+                        class="text-[10px] md:text-xs font-mono text-zinc-500 block mb-2"
+                    >
+                        Event / 2025
+                    </span>
+                    <h3
+                        class="text-2xl md:text-4xl font-serif italic text-white group-hover:text-zinc-200 transition-colors"
+                    >
+                        Budget Debate
+                    </h3>
+                </div>
+                <div class="flex flex-col md:items-end gap-1">
+                    <p class="text-white text-lg md:text-xl">Participant</p>
+                    <span class="text-zinc-500 text-sm font-mono">2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work List (Swiss Style) -->
+    <section
+        id="work"
+        class="py-20 md:py-32 px-6 md:px-12 max-w-[1800px] mx-auto border-t border-white/10"
+    >
+        <div class="flex items-end justify-between mb-12 md:mb-20">
+            <h2 class="text-xs md:text-sm uppercase tracking-widest">
+                Selected Works
+            </h2>
+            <span
+                class="text-xs md:text-sm uppercase tracking-widest text-zinc-500"
+                >(03)</span
+            >
+        </div>
+
+        <div class="flex flex-col">
+            {
+                projects.map((project, i) => (
+                    <a
+                        href={project.link}
+                        class="group border-b border-white/10 py-12 md:py-16 flex flex-col md:flex-row justify-between items-start md:items-center hover:bg-white/5 transition-colors px-0 md:px-6 md:-mx-6 active:bg-white/5"
+                    >
+                        <div class="w-full md:w-1/3 mb-6 md:mb-0">
+                            <span class="text-[10px] md:text-xs font-mono text-zinc-500 block mb-3">
+                                0{i + 1} / {project.category}
+                            </span>
+                            <h3 class="text-3xl md:text-6xl font-serif italic group-hover:translate-x-4 transition-transform duration-500 group-hover:text-white text-zinc-300">
+                                {project.title}
+                            </h3>
+                        </div>
+                        <p class="text-zinc-400 max-w-md md:text-right opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 text-sm md:text-lg mb-4 md:mb-0 hidden md:block leading-relaxed">
+                            {project.description}
+                        </p>
+                        <span class="text-xs md:text-sm font-mono text-zinc-500 mt-2 md:mt-0">
+                            {project.year}
+                        </span>
+                    </a>
+                ))
+            }
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section
+        id="about"
+        class="py-20 md:py-32 px-6 md:px-12 max-w-[1800px] mx-auto border-t border-white/10"
+    >
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-32">
+            <div>
+                <h2
+                    class="text-xs md:text-sm uppercase tracking-widest mb-10 w-fit border-b border-white/30 pb-1"
+                >
+                    About
+                </h2>
+                <div
+                    class="text-2xl md:text-5xl leading-tight font-serif space-y-8 md:space-y-10"
+                >
+                    <p class="text-zinc-200">
+                        I am a multidisciplinary developer based in Pakistan,
+                        focused on the intersection of design, technology, and
+                        user experience.
+                    </p>
+                    <p class="text-zinc-500">
+                        My work is characterized by a strict adherence to
+                        typographic rules, performance metrics, and accessible
+                        interfaces.
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-16">
+                <div>
+                    <h3
+                        class="text-[10px] md:text-xs uppercase tracking-widest text-zinc-500 mb-8"
+                    >
+                        Stack
+                    </h3>
+                    <div
+                        class="grid grid-cols-2 gap-x-8 gap-y-4 text-sm md:text-base text-zinc-300 font-mono"
+                    >
+                        <span>TypeScript</span>
+                        <span>React / Next.js</span>
+                        <span>Astro</span>
+                        <span>Tailwind CSS</span>
+                        <span>Node.js</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3
+                        class="text-[10px] md:text-xs uppercase tracking-widest text-zinc-500 mb-8"
+                    >
+                        Connect
+                    </h3>
+                    <div
+                        class="flex flex-col gap-3 text-sm md:text-base font-mono"
+                    >
+                        <a
+                            href="https://github.com/osama-farooqui"
+                            target="_blank"
+                            class="hover:text-white text-zinc-400 transition-colors w-fit hover:underline decoration-white/30 underline-offset-4"
+                            >GitHub ↗</a
+                        >
+                        <a
+                            href="https://linkedin.com/in/osama-farooqui"
+                            target="_blank"
+                            class="hover:text-white text-zinc-400 transition-colors w-fit hover:underline decoration-white/30 underline-offset-4"
+                            >LinkedIn ↗</a
+                        >
+                        <a
+                            href="mailto:osama.farooqui@outlook.com"
+                            class="hover:text-white text-zinc-400 transition-colors w-fit hover:underline decoration-white/30 underline-offset-4"
+                            >Email ↗</a
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section
+        id="contact"
+        class="py-20 md:py-32 px-6 md:px-12 max-w-[1800px] mx-auto border-t border-white/10"
+    >
+        <h2
+            class="text-xs md:text-sm uppercase tracking-widest mb-10 text-zinc-500"
+        >
+            Contact
+        </h2>
+        <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-end gap-12"
+        >
+            <h3
+                class="text-5xl md:text-[8vw] font-serif max-w-5xl leading-[0.9] tracking-tight"
+            >
+                Interested in <br /> working together?
+            </h3>
+            <a
+                href="mailto:osama.farooqui@outlook.com"
+                class="inline-block text-xl md:text-2xl text-zinc-400 hover:text-white transition-colors border-b border-zinc-800 hover:border-white pb-1"
+                >Get in touch &rarr;</a
+            >
+        </div>
+    </section>
+</Layout>
